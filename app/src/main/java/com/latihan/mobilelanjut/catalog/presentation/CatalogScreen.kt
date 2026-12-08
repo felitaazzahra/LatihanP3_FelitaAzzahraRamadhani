@@ -210,7 +210,7 @@ private fun HeaderIdentityCard(
             modifier = Modifier.padding(16.dp)
         ) {
             Text(
-                text = "Chafidz Shafrijal • NIM 42240235",
+                text = "Felita Azzahra Ramadhani • NIM 42240184",
                 color = Color.White,
                 fontSize = 18.sp,
                 fontWeight = FontWeight.Bold

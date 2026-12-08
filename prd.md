@@ -5,8 +5,8 @@
 - **Mata Kuliah:** Pemrograman Mobile Advanced (RKK-0604) / T=2, P=1
 - **Program Studi / Semester:** Rekayasa Perangkat Lunak (S1) / Semester 6
 - **Dosen Pengampu:** Rosidin, S. Kom., M. Kom.
-- **Nama Mahasiswa:** Chafidz Shafrijal
-- **NIM:** 42240235
+- **Nama Mahasiswa:** Felita Azzahra Ramadhani
+- **NIM:** 42240184
 - **Kelas:** RPL 5A 2024
 - **Package Name:** `com.latihan.mobilelanjut`
 - **Application ID:** `com.latihan.mobilelanjut.chafidzshafrijal`
@@ -26,7 +26,7 @@
    - Saat tombol `+ Beli` ditekan, `cartCount` bertambah `1` dan `CatalogMessage.ShowSnackbar` dipancarkan lewat `SharedFlow` untuk ditampilkan sekali lewat `SnackbarHost`.
 
 ## 3. Kustomisasi Wajib Tugas Pengembangan Mandiri
-1. **Identitas di Layar:** Tampilkan `Chafidz Shafrijal • NIM 42240235` dan `Kelas RPL 5A 2024 • Katalog Belanja Reaktif` di kartu header.
+1. **Identitas di Layar:** Tampilkan `Felita Azzahra Ramadhani • NIM 42240184` dan `Kelas RPL 5A 2024 • Katalog Belanja Reaktif` di kartu header.
 2. **Palet Warna Tema Sendiri:** Gunakan warna utama **Biru Indigo (`0xFF3730A3`)** dengan permukaan lembut `0xFFEEF2FF` dan latar belakang `0xFFF8FAFC` (bukan hijau bawaan modul).
 3. **Katalog Produk Kustom (Minimal 5 Item):** Sediakan minimal 5 produk bertema **Perlengkapan Ngopi & Kuliner** (`Kopi Gula Aren Signature`, `Matcha Latte Dingin`, `Butter Croissant Panggang`, `Almond Pain au Chocolat`, `Tumbler Insulated 500ml`) dengan kategori `Kopi & Minuman`, `Pastry`, dan `Aksesoris`.
 4. **Fitur Tambahan di `CatalogViewModel` & `CatalogScreen`:**
